@@ -1,0 +1,21 @@
+# Python & caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Competition data & papers
+data/
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.docx
+*.zip
+*.7z
+
+# OS
+.DS_Store
+Thumbs.db
