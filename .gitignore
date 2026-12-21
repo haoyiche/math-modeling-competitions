@@ -6,13 +6,14 @@ venv/
 .idea/
 .vscode/
 
-# Competition data & papers
+# Competition data & papers (allow anonymized papers inside paper/)
 data/
 *.xlsx
 *.xls
 *.csv
 *.pdf
 *.docx
+!**/paper/*.docx
 *.zip
 *.7z
 
